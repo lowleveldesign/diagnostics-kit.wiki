@@ -1,5 +1,4 @@
-Collecting logs from ASP.NET MVC applications
-=====================================
+## Collecting logs from ASP.NET MVC applications ##
 
 To collect error logs from ASP.NET MVC application install **LowLevelDesign.Diagnostics.Harvester.AspNet.Mvc** nuget package. It contains an exception filter which will send logs to the log store (Castle). Then add a key **lowleveldesign.diagnostics.url** in the appsettings section of the configuration file to store the main diagnostics application (Castle) url, eg.:
 

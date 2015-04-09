@@ -1,12 +1,9 @@
-Storing logs in the MySql database
-============================
+## Storing logs in the MySql database ##
 
-Configuration
------------------
+### Configuration ###
 
 FIXME: information how logs can be stored in different tables, base table schema
 
-Maintenance
-----------------
+### Maintenance ###
 
 FIXME: partitions etc.

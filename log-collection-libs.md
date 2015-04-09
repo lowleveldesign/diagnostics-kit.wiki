@@ -1,8 +1,6 @@
-Collecting logs from logging libraries
-=============================
+## Collecting logs from logging libraries ##
 
-NLog
-------
+### NLog ###
 
 In order to send NLog log events to the Diagnostics Castle you need to install **LowLevelDesign.Diagnostics.Harvester.NLog** nuget package in your applicaiton. Then you only need to add the following sections to your application configuration file (or nlog.config):
 
@@ -30,8 +28,7 @@ In order to send NLog log events to the Diagnostics Castle you need to install *
 
 Adjust logger levels and set the Diagnostics Castle url to a valid one and NLog log events should start appearing in the diagnostics log viewer.
 
-log4net
----------
+### log4net ###
 
 In order to collect log4net logs in the Diagnostics Castle you need to install the **LowLevelDesign.Diagnostics.Harvester.log4net** nuget package and add the following settings to your application configuration file:
 
@@ -58,8 +55,7 @@ In order to collect log4net logs in the Diagnostics Castle you need to install t
 
 Adjust logger parameters to your needs, set the Diagnostics Castle url to a valid one and log4net logs should appear in the diagnostics logs viewer.
 
-System.Diagnostics
--------------------------
+### System.Diagnostics ###
 
 Install **LowLevelDesign.Diagnostics.Harvester.SystemDiagnostics** nuget package in your application. Then add the following section to your application configuration file:
 

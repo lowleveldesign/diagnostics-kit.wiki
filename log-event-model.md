@@ -1,8 +1,8 @@
-# Log Record #
+## Log Record ##
 
 Subsequent sections describe information pushed to the diagnostics board each time an event log is generated.
 
-## General information ##
+### General information ###
 
 Field | Type | Description
 -------|--------|---------------
@@ -15,7 +15,7 @@ Field | Type | Description
 **ExceptionAdditionalInfo**|`string`| this field contains additional information about the exception (such as stack trace, inner exception information etc.)
 **CorrelationId** | `string` | identifier of the log context - used to group logs coming from different sources
 
-## Server and application related information ##
+### Server and application related information ###
 
 Field | Type | Description
 -------|--------|---------------
@@ -25,7 +25,7 @@ Field | Type | Description
 **ThreadId** | `numeric` | ID of the thread generating the log
 **Identity**|`string`|Identity associated with the event which generated the log (usually it's identity of the process, but for some events it might the user which tries to access the application)
 
-## Request related information (log events from web applications) ##
+### Request related information (log events from web applications) ###
 
 Field | Type | Description
 -------|--------|---------------
@@ -39,7 +39,7 @@ Field | Type | Description
 **RequestData**|`string`|first 1KB of data sent in HTTP request
 **ResponseData**|`string`|first 1KB of data sent in HTTP response
 
-## Windows Service related information ##
+### Windows Service related information ###
 
 
 Field | Type | Description
@@ -47,7 +47,7 @@ Field | Type | Description
 **ServiceName** | `string` | service name
 **ServiceDisplayName** | `string` | display service name
 
-## Performance related information (log events from Muskeeter) ##
+### Performance related information (log events from Muskeeter) ###
 
 A list of **PerformaceCounterValue**'s:
 
