@@ -26,13 +26,15 @@
 
 ### 3. Logs storage
 
-#### 3.1. Default log store (Lucene.NET) FIXME
+#### 3.1. [General information](logstore-general-info)
 
-#### 3.2. SOLR log store FIXME
+#### 3.2. Default log store (Lucene.NET) FIXME
 
-#### 3.3. [MySql log store](logstore-mysql)
+#### 3.3. SOLR log store FIXME
 
-#### 3.4. SQL Server log store FIXME
+#### 3.4. [MySql log store](logstore-mysql)
+
+#### 3.5. SQL Server log store FIXME
 
 ### 4. System and services monitoring (Musketeer)
 
