@@ -1,5 +1,5 @@
-Collecting logs from ASP.NET applications
-=================================
+## Collecting logs from ASP.NET applications ##
+
 
 To collect error logs from ASP.NET application install **LowLevelDesign.Diagnostics.Harvester.AspNet** nuget package. Then add a key **lowleveldesign.diagnostics.url** in the appsettings section of the configuration file to store the main diagnostics application (Castle) url, eg.:
 
@@ -11,8 +11,7 @@ To collect error logs from ASP.NET application install **LowLevelDesign.Diagnost
 </configuration>
 ```
 
-Log errors with HttpModule
-----------------------------------
+### Log errors with HttpModule ###
 
 In order to log errors from the HttpModule add the following lines to your application web.config file:
 
@@ -28,8 +27,7 @@ In order to log errors from the HttpModule add the following lines to your appli
 </configuration>
 ```
 
-Log errors using ASP.NET Health Monitoring
--------------------------------------------------------
+### Log errors using ASP.NET Health Monitoring ###
 
 ASP.NET Health Monitoring is a non-invasive method of collecting logs from ASP.NET application and it was present in ASP.NET from the very beginning. Its configuration is a bit complicated, but if you are interested only in collecting error events you can simply add the following lines to the web.config files and events should start appearing in the diagnostics log viewer:
 
