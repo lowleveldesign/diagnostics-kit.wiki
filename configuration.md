@@ -24,6 +24,6 @@ The ADO.NET connection in the web.config file must be named **configdb**, eg.:
 
 If not found, the application will throw a configuration exception: **'configdb' connection string is missing. Please add it to the web.config file.**
 
-**REMARK:** for better performance applications configuration is cached. If you have multiple instances of Diagnostics Castle running behind a load balancer it may take up to 20 minutes for the changes to propagate.
+**REMARK:** for better performance the applications configuration is cached. If you have multiple instances of Diagnostics Castle running behind a load balancer it may take up to 20 minutes for the changes to propagate.
 
 
