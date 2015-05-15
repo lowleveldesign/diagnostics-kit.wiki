@@ -4,7 +4,7 @@
 
 #### 1.1. Overview FIXME
 
-#### 1.2. Configuration FIXME
+#### 1.2. [Configuration](configuration)
 
 #### 1.3. Replication and multi-instance mode FIXME
 
