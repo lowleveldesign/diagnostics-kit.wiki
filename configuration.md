@@ -1,8 +1,9 @@
 ## Diagnostics Castle configuration ##
 
-### Configuration storage ###
+Diagnostics Castle requires a database table to store applications configuration. Applications are identified by their paths and have nice names (for displaying in the grid). Additionally one of the configuration tables contains IIS setup data sent by the [Musketeer](musketeer). Diagnostics Castle communicates with the underlying database through the `IAppConfigurationManager` instance. Some log stores provide their own implementation of this class (for instance `MySqlConfigurationManager`) optimized for their data store. If your chosen log store does not have such an implementation you may use the default one (available in the **LowLevelDesign.Diagnostics.LogStore.Defaults** assembly). **It should be used only in single-instance mode** (more information about instance modes can be found [here](1.3.instance-modes)).
 
-Diagnostics Castle requires a database table to store applications configuration. Applications are identified by their paths and each application may be excluded (starts with this state) and have a nice name (for displaying in the grid). You may use any database supporting ADO.NET (eg. SQL Server, SQL Server CE, SQLite, MySql etc.). The script for creating the table in SQL Server looks as follows:
+
+ You may use any database supporting ADO.NET (eg. SQL Server, SQL Server CE, SQLite, MySql etc.). The script for creating the table in SQL Server looks as follows:
 
 ```sql
 create table Applications (
@@ -33,4 +34,3 @@ If not found, the application will throw a configuration exception: **'configdb'
 FIXME if application is excluded, logs won't be collected
 
 FIXME apps with Paths longer than 2000 are not supported, max application name is 500
-
