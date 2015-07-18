@@ -2,11 +2,11 @@
 
 ### 1. Diagnostics Kit architecture
 
-#### 1.1. Overview FIXME
+#### 1.1. [Overview FIXME](1.architecture)
 
 #### 1.2. [Configuration](1.2.configuration)
 
-#### 1.3. Replication and multi-instance mode FIXME
+#### 1.3. [Replication and multi-instance mode FIXME](1.3.instance-modes)
 
 ### 2. Logs collection
 
@@ -38,7 +38,7 @@
 
 ### 4. System and services monitoring (Musketeer)
 
-#### 4.1. Overview FIXME
+#### 4.1. [Overview FIXME](4.1.musketeer)
 
 #### 4.2. Agents installation and configuration FIXME
 
