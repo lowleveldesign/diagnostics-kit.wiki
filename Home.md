@@ -10,6 +10,8 @@
 
 #### 1.4. [Replication and multi-instance mode FIXME](1.4.instance-modes)
 
+#### 1.5. Running multiple instances of DiagnosticsCastle for different log types FIXME
+
 ### 2. Logs collection
 
 #### 2.1. [Overview](2.1.log-collection-general-info)
@@ -42,8 +44,6 @@
 
 #### 4.2. Agents installation and configuration FIXME
 
-### 4. Miscellaneous
+### 5. Fiddler plugin for testing web servers (Bishop)
 
-#### 4.1. Running multiple instances of DiagnosticsCastle for different log types FIXME
-
-#### 4.2. Fiddler plugin for testing web servers with skipping proxies FIXME
+#### 5.1 [Overview FIXME](5.1.bishop)
