@@ -2,15 +2,17 @@
 
 ### 1. Diagnostics Kit architecture
 
-#### 1.1. [Overview FIXME](1.architecture)
+#### 1.1. [Overview FIXME](1.1.architecture)
 
-#### 1.2. [Configuration](1.2.configuration)
+#### 1.2. [Installation](1.2.installation)
 
-#### 1.3. [Replication and multi-instance mode FIXME](1.3.instance-modes)
+#### 1.3. [Configuration](1.3.configuration)
+
+#### 1.4. [Replication and multi-instance mode FIXME](1.4.instance-modes)
 
 ### 2. Logs collection
 
-#### 2.1. [General information](2.1.log-collection-general-info)
+#### 2.1. [Overview](2.1.log-collection-general-info)
 
 #### 2.2. [Description of the Log Record fields](2.2.log-event-model)
 
@@ -26,7 +28,7 @@
 
 ### 3. Logs storage
 
-#### 3.1. [General information](3.1.log-store-general-info)
+#### 3.1. [Overview](3.1.log-store-general-info)
 
 #### 3.2. [MySql log store](3.2.log-store-mysql)
 
