@@ -34,9 +34,9 @@
 
 #### 3.2. [MySql log store](3.2.log-store-mysql)
 
-#### 3.3. [ElasticSearch log store](3.3.elastic-search)
+#### 3.3. [ElasticSearch log store](3.3.log-store-elastic-search)
 
-#### 3.4. SQL Server log store FIXME
+#### 3.4. [SQL Server log store](3.4.log-store-sql-server)
 
 ### 4. System and services monitoring (Musketeer)
 
