@@ -10,7 +10,9 @@
 
 #### 1.4. [Replication and multi-instance mode FIXME](1.4.instance-modes)
 
-#### 1.5. Running multiple instances of DiagnosticsCastle for different log types FIXME
+#### 1.5. [Authentication and authorization](1.5.authentication)
+
+#### 1.6. Running multiple instances of DiagnosticsCastle for different log types FIXME
 
 ### 2. Logs collection
 
