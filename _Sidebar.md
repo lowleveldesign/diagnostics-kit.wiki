@@ -5,9 +5,8 @@
 1.1. [Overview](1.1.architecture)<br />
 1.2. [Installation](1.2.installation)<br />
 1.3. [Configuration](1.3.configuration)<br />
-1.4. [Replication and multi-instance mode](1.4.instance-modes)<br />
-1.5. [Authentication and authorization](1.5.authentication)<br />
-1.6. [Miscellaneous](1.6.miscellaneous)
+1.4. [Authentication and authorization](1.4.authentication)<br />
+1.5. [Miscellaneous](1.5.miscellaneous)
 
 **2. Logs collection**
 
