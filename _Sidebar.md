@@ -1,12 +1,13 @@
 [Wiki root](home)
 
 1. **Diagnostics Kit architecture**
-1.1. [Overview FIXME](1.1.architecture)
-1.2. [Installation](1.2.installation)
-1.3. [Configuration](1.3.configuration)
-1.4. [Replication and multi-instance mode](1.4.instance-modes)
-1.5. [Authentication and authorization](1.5.authentication)
-1.6. [Miscellaneous](1.6.miscellaneous)
+
+1. [Overview FIXME](1.1.architecture)
+2. [Installation](1.2.installation)
+3. [Configuration](1.3.configuration)
+4. [Replication and multi-instance mode](1.4.instance-modes)
+5. [Authentication and authorization](1.5.authentication)
+6. [Miscellaneous](1.6.miscellaneous)
 
 2. **Logs collection**
 2.1. [Overview](2.1.log-collection-general-info)
