@@ -40,8 +40,6 @@
 
 #### 4.1. [Overview](4.1.musketeer)
 
-#### 4.2. [Agents installation and configuration](4.2.musketeer-installation-configuration)
-
 ### 5. Fiddler plugin for testing web servers (Bishop)
 
 #### 5.1 [Overview](5.1.bishop)

@@ -26,8 +26,7 @@
 
 **4. System and services monitoring (Musketeer)**
 
-4.1. [Overview](4.1.musketeer)<br />
-4.2. [Agents installation and configuration](4.2.musketeer-installation-configuration)
+4.1. [Overview](4.1.musketeer)
 
 **5. Fiddler plugin for testing web servers (Bishop)**
 
