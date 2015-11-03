@@ -36,8 +36,6 @@
 
 #### 3.3. [ElasticSearch log store](3.3.log-store-elastic-search)
 
-#### 3.4. [SQL Server log store](3.4.log-store-sql-server)
-
 ### 4. System and services monitoring (Musketeer)
 
 #### 4.1. [Overview](4.1.musketeer)
