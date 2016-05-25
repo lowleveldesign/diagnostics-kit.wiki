@@ -4,7 +4,7 @@
 
 #### 1.1. [Overview](1.1.architecture)
 
-#### 1.2. [Installation](1.2.installation)
+#### 1.2. [Installation and updates](1.2.installation)
 
 #### 1.3. [Configuration](1.3.configuration)
 
