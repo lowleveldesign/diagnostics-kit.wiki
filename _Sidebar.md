@@ -3,7 +3,7 @@
 **1. Diagnostics Kit architecture**
 
 1.1. [Overview](1.1.architecture)<br />
-1.2. [Installation](1.2.installation)<br />
+1.2. [Installation and updates](1.2.installation)<br />
 1.3. [Configuration](1.3.configuration)<br />
 1.4. [Authentication and authorization](1.4.authentication)<br />
 1.5. [Miscellaneous](1.5.miscellaneous)
