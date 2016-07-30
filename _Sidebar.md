@@ -23,6 +23,7 @@
 3.1. [Overview](3.1.log-store-general-info)<br />
 3.2. [MySql log store](3.2.log-store-mysql)<br />
 3.3. [ElasticSearch log store](3.3.log-store-elastic-search)<br />
+3.4. [Sql Server log store](3.4.log-store-sql-server)<br />
 
 **4. System and services monitoring (Musketeer)**
 
